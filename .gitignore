@@ -1,0 +1,36 @@
+# Composer vendor folder
+/vendor/
+
+# Composer lock file (optional to include if library)
+composer.lock
+
+# IDE files
+.idea/
+*.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.cache
+*.tmp
+
+# PHPUnit cache and coverage
+.phpunit.result.cache
+coverage/
+
+# Node modules (if you include any JS tools)
+node_modules/
+
+# Build outputs (if any)
+dist/
+build/
+
+# Optional: ignore local test environment files
+.env
+.env.local
+.env.testing

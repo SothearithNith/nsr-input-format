@@ -1,0 +1,25 @@
+{
+  "name": "niths/nsr-input-format",
+  "description": "Give us for easy for input other format",
+  "autoload": {
+    "psr-4": {
+      "Niths\\NsrInputFormat\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Sothearith",
+      "email": "nithsothearith0@gmail.com"
+    }
+  ],
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Niths\\NsrInputFormat\\NsrInputFormatServiceProvider"
+      ]
+    }
+  },
+  "require-dev": {
+    "illuminate/support": "^12.40"
+  }
+}
